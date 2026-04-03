@@ -3,7 +3,7 @@
 **Course:** NLP (HW3)  
 **Dataset:** [`ucberkeley-dlab/measuring-hate-speech`](https://huggingface.co/datasets/ucberkeley-dlab/measuring-hate-speech) (Hugging Face)
 
-This report summarizes my hate speech classification experiments on the Measuring Hate Speech corpus. **Section 5** matches the current `outputs/results_table.csv` produced by `python src/07_metrics.py` (numeric values rounded to four decimals).
+This report summarizes my hate speech classification experiments on the Measuring Hate Speech corpus. **Section 5** matches the current `outputs/results_table.csv` produced by `python src/07_metrics.py` .
 
 ---
 
@@ -20,8 +20,6 @@ This report summarizes my hate speech classification experiments on the Measurin
 **Train / validation / test split:** Because the official release is a single annotator-level split, we **split by `comment_id`** only (stratified on the binary label). The same text never appears in both train and test, avoiding leakage from duplicate comments across annotators.
 
 ### Evaluation metrics
-
-We report:
 
 | Metric | Role |
 |--------|------|
@@ -47,7 +45,7 @@ The **test** set is **20%** of comment-level units; **validation** is **10%** of
 
 ## 2. Fine-tuned models
 
-We fine-tune **two different base encoders** (not checkpoints already specialized for this task), using **parameter-efficient fine-tuning (PEFT) with LoRA** via Hugging Face `peft` and `transformers` `Trainer`.
+ Fine-tuned **two different base encoders** , using **parameter-efficient fine-tuning (PEFT) with LoRA** via Hugging Face `peft` and `transformers` `Trainer`.
 
 ### Models
 
