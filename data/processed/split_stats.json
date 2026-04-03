@@ -1,0 +1,26 @@
+{
+  "random_state": 42,
+  "splits": [
+    {
+      "split": "train",
+      "n_comments": 28486,
+      "n_label_0": 21032,
+      "n_label_1": 7454,
+      "prop_label_1": 0.2616724004774275
+    },
+    {
+      "split": "val",
+      "n_comments": 3166,
+      "n_label_0": 2337,
+      "n_label_1": 829,
+      "prop_label_1": 0.2618445988629185
+    },
+    {
+      "split": "test",
+      "n_comments": 7913,
+      "n_label_0": 5842,
+      "n_label_1": 2071,
+      "prop_label_1": 0.2617212182484519
+    }
+  ]
+}

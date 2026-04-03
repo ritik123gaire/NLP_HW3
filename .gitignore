@@ -1,0 +1,44 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+ENV/
+env/
+
+# Local secrets and environment files
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Build and coverage artifacts
+build/
+dist/
+htmlcov/
+coverage/
+*.egg-info/
+
+# Generated experiment outputs
+outputs/predictions_*.csv
+outputs/results_table.csv
+outputs/model_lora_*/
+
+# Hugging Face caches and downloads
+.cache/
+.huggingface/
